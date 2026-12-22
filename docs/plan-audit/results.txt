@@ -1,0 +1,68 @@
+selection text_input, expected São!, got São!
+selection password_input, expected São!, got São!
+selection search_input, expected São!, got São!
+selection text_area, expected São!, got São!
+selection code_editor, expected São!, got São!
+tree initially B then Down, expected C, got C
+two plus clicks, expected 3, got 3, typing false
+integer control 0, expected 16777217, got 16777217
+integer control 1, expected 16777217, got 16777217
+integer control 2, expected 16777217, got 16777217
+Ctrl Tab shortcut, got Keybind{key = "TAB", mods = bit_set[Modifier]{Ctrl}}, focus left recorder false
+multiline allocation bottom 40.6, text command bottom 39.2, next text top 40.6
+wrapped heading bottom 69.6, last heading line top 34.8, next label top 77.6
+default modal dismissal, expected false, got false
+nested Escape expected parent true child false, got true false
+toast focus targets 1, accessible nodes 2
+disabled action executed false
+rows 3, 2, 1, 0 starting on 1, Down expected 0, got 0
+chip flow First at y 0 to 26
+chip flow Second at y 32 to 58
+chip flow Third at y 64 to 90
+chip flow After at y 98 to 132
+drag overlapped range thumbs from minimum to 75 percent, got 0.00 and 0.75
+accessible range request lower 0.5 upper 0.6, got 0.50 and 0.60
+date frame 0, value Date{year = 2026, month = 1, day = 1}, display year 2026, open true, focus Date
+date frame 1, value Date{year = 2026, month = 1, day = 2}, display year 2026, open true, focus Date
+date frame 2, value Date{year = 2026, month = 1, day = 2}, display year 2026, open false, focus Date
+submenu frame 0, open regions 1, Project false Print false
+submenu frame 1, open regions 2, Project false Print false
+submenu frame 2, open regions 2, Project true Print false
+layout frame 0, B hit x 340, final x 340, clicked true
+layout frame 1, B hit x 340, final x 340, clicked true
+Light primary 15.78 secondary 5.89 on accent 5.72 accent on selected 4.99 warning on surface 3.20 success on surface 4.38
+Dark primary 15.47 secondary 8.33 on accent 8.11 accent on selected 5.66 warning on surface 10.52 success on surface 9.28
+calendar inline false, day 15 in layer Popup, inert false
+calendar inline false, click day 15, got day 15
+calendar inline true, day 15 in layer Base, inert false
+calendar inline true, click day 15, got day 15
+Ctrl Tab after idle frame, got Keybind{key = "TAB", mods = bit_set[Modifier]{Ctrl}}
+dropdown click Down Enter expected 1, got 1
+scrolling plain labels, focus targets 1
+F7 reading Item 7, offscreen false, offset 70.1
+two plus clicks on separate frames, expected 3, got 3, typing false
+completion fmt.pr, expected fmt.println, got fmt.println
+palette frame 0, focus Query, open true, executed index -1, callback count 0
+palette frame 1, focus Dismiss, open true, executed index -1, callback count 0
+palette frame 2, focus None, open false, executed index -1, callback count 0
+window click, front true, behind false
+Light Warning label on surface 4.51
+Light Success label on surface 4.54
+Light selected sidebar text 4.99
+Dark Warning label on surface 10.52
+Dark Success label on surface 9.28
+Dark selected sidebar text 5.66
+one million rows, moving list: 0.0110 ms/frame, 0 tracked allocations in 100 frames
+one million rows, stationary tree: 0.0084 ms/frame, 0 tracked allocations in 100 frames
+one million rows, moving tree: 0.0159 ms/frame, 0 tracked allocations in 100 frames
+one million rows, moving tree after 350 warmups: 0.0076 ms/frame, 0 tracked allocations in 100 frames
+filter frame 0, displayed name a.txt, row a.txt, chosen false, result ends in b.csv false
+filter frame 1, displayed name , row b.csv, chosen false, result ends in b.csv false
+filter frame 2, displayed name , row b.csv, chosen false, result ends in b.csv false
+two hour increments starting at 1, expected 3, got 3
+Switch hover true held false, draw commands changed from idle true
+Switch hover true held true, draw commands changed from idle true
+Radio hover true held false, draw commands changed from idle true
+Radio hover true held true, draw commands changed from idle true
+Checkbox hover true held false, draw commands changed from idle true
+Checkbox hover true held true, draw commands changed from idle true
